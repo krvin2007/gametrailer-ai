@@ -33,6 +33,13 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# trae
+.trae/
+
+# local temp
+.tmp_pixverse_concat2/
+.tmp_pixverse_concat3/
+
 # vercel
 .vercel
 
